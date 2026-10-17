@@ -1,10 +1,3 @@
--6
-Lines changed: 0 additions & 6 deletions
-
-
-Original file line number	Original file line	Diff line number	Diff line change
-@@ -1,45 +1,39 @@
-
 <!--
 **Divya-Rana-CSE/Divya-Rana-CSE** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 Here are some ideas to get you started:
