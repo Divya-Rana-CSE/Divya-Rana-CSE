@@ -1,39 +1,47 @@
-<!--
-**Divya-Rana-CSE/Divya-Rana-CSE** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-Here are some ideas to get you started:
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# 👋 Hi, I'm Divya Rana
 
-## 👋 Hi, I'm Divya Rana
+🎓 B.Tech Computer Science & Engineering student specializing in Cybersecurity.
 
-I’m a B.Tech CSE student passionate about cybersecurity and SOC operations.
+I'm interested in **Windows Reverse Engineering, Malware Analysis, and Cybersecurity Research**. I enjoy understanding how software works internally, analysing executable behaviour, and exploring security vulnerabilities.
 
-Exploring the world of threat detection, digital forensics, and incident response, and constantly learning how to defend systems from real-world attacks.
+Currently building my foundations in Windows internals, PE file analysis, x86-64 assembly, and debugging.
 
-Building hands-on skills through SOC labs and challenges on platforms like LetsDefend.
-Learning how to analyze alerts, investigate incidents, and understand attacker behaviors.
-Continuously improving my technical knowledge in networking, SIEM tools, and security fundamentals.
-## 🎯 Currently 
-- Building hands-on SOC skills through labs on [LetsDefend](https://app.letsdefend.io)  
-- Strengthening my fundamentals in **networking**, **SIEM tools**, and **security operations**
-- Performing log analysis, network traffic inspection, and malware investigation
+## 🎯 Currently Learning
 
-## 🧰 Tools & Technologies I Use
-| Category | Tools |
-|-----------|--------|
-| **Security Tools** | Wireshark, Splunk, LetsDefend Labs |
-| **Networking & Analysis** | Nmap, TCPDump, Security Onion |
-| **Programming** | Python (automation, data analysis) |
-| **Operating Systems** | Linux (Ubuntu/Kali), Windows |
+- Windows Reverse Engineering and PE file structure
+- x86-64 Assembly and debugging with **x64dbg**
+- Static and Dynamic Malware Analysis
+- Program execution flow, registers, and memory concepts
+- Cybersecurity fundamentals and network analysis
 
-## 📫 How to Reach Me
-💼 LinkedIn: https://www.linkedin.com/in/divya-rana-cs/
+## 🛠️ Tools & Technologies
 
-💬 *Always eager to connect, collaborate, and grow in the cybersecurity community.*
+| Category | Tools & Technologies |
+|---|---|
+| **Reverse Engineering** | x64dbg, Detect It Easy (DIE) |
+| **Security Analysis** | Wireshark, Burp Suite, Nmap |
+| **Programming** | Python, C/C++ fundamentals |
+| **Operating Systems** | Windows, Linux |
+| **Security Platforms** | LetsDefend |
+
+## 🚀 Projects
+
+- **Windows CrackMe Analysis & Binary Patching** – Analysed password validation, conditional branching, and execution flow using x64dbg.
+- **Sentinel – Network Anomaly Detection** – Machine learning-based network anomaly detection with a web dashboard.
+- **Malicious URL Detection** – Research project exploring feature engineering and machine learning for malicious URL classification.
+- **TermLens** – AI-powered browser extension for analysing privacy policies and identifying potential risks.
+
+## 📚 Areas of Interest
+
+- Windows Reverse Engineering
+- Malware Analysis
+- Digital Forensics
+- Vulnerability Assessment
+- Threat Detection and Incident Response
+
+## 📫 Connect With Me
+
+- **LinkedIn:** [Divya Rana](https://www.linkedin.com/in/divya-rana-cs/)
+- **GitHub:** [Divya-Rana-CSE](https://github.com/Divya-Rana-CSE)
+
+*Always learning, experimenting, and building my understanding of cybersecurity—one project at a time.*
