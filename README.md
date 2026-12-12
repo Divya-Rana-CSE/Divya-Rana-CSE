@@ -54,7 +54,6 @@
 
 <p align="left">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=Divya-Rana-CSE&show_icons=true&theme=default&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Divya-Rana-CSE&layout=compact&hide_border=true&exclude_repo=Jupyter_Projects" />
 </p>
 
 ### 📫 Connect With Me
